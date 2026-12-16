@@ -14,14 +14,14 @@ size_categories:
 
 # AI model retirement calendar and code-mention counts
 
-Daily-updated calendar of announced retirements of AI models across providers (Anthropic, AWS Bedrock, Azure OpenAI / Foundry, Cohere, Google Gemini API, Google Vertex AI, Mistral, OpenAI), with the provider's own wording for every date, and a daily count of public GitHub files that still mention each retiring model id.
+Daily-updated calendar of announced retirements of AI models across providers (Anthropic, AWS Bedrock, Azure OpenAI / Foundry, Cohere, Google Vertex AI, Mistral, OpenAI), with the provider's own wording for every date, and a daily count of public GitHub files that still mention each retiring model id.
 
 Maintained by **Extant Lab** (https://extantlab.org), an independent research lab run by Igor Ivitskiy. Canonical page: https://extantlab.org/data/
 
 ## Files
 
-- `model-retirements.csv` — 825 rows. One row = one verified model id × platform × scope (regions) × date role. Columns: model_id, display_name, provider, platform, scope, role (retirement, shutdown, eol, not_before, deprecation, legacy, extended_access, announced), date, effect (shutdown / redirect / auto-replace / restricted / unknown), redirect_to, replacement (as named by the provider), source_url, snapshot_sha256 (hash of the provider page text we read), read_utc.
-- `mention-counts.csv` — 4762 rows. One row = one daily GitHub code-search count for an exact model id. Columns: t, model_id, total_count, status, incomplete, instrument_key.
+- `model-retirements.csv` — 774 rows. One row = one verified model id × platform × scope (regions) × date role. Columns: model_id, display_name, provider, platform, scope, role (retirement, shutdown, eol, not_before, deprecation, legacy, extended_access, announced), date, effect (shutdown / redirect / auto-replace / restricted / unknown), redirect_to, replacement (as named by the provider), source_url, snapshot_sha256 (hash of the provider page text we read), read_utc.
+- `mention-counts.csv` — 5018 rows. One row = one daily GitHub code-search count for an exact model id. Columns: t, model_id, total_count, status, incomplete, instrument_key.
 
 ## How it is made
 
@@ -35,4 +35,4 @@ Period: dates from 2023-06-13 to 2028-05-20; daily counts since 2026-11-26. Prov
 
 Extant Lab (2026). AI model retirement calendar and code-mention counts. https://extantlab.org/data/
 
-Last updated: 2026-12-15 (UTC)
+Last updated: 2026-12-16 (UTC)
