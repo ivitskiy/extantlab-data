@@ -18,6 +18,28 @@ Daily-updated calendar of announced retirements of AI models across providers (A
 
 Maintained by **Extant Lab** (https://extantlab.org), an independent research lab run by Igor Ivitskiy. Canonical page: https://extantlab.org/data/
 
+<!-- credit-and-ai v1 -->
+## Credit line (required by CC BY 4.0)
+
+If you quote or reuse any date or count, add this line with the link:
+
+> Data: Extant Lab, AI model retirement calendar — https://extantlab.org/data/
+
+HTML: `<a href="https://extantlab.org/data/">Data: Extant Lab, AI model retirement calendar</a>`
+
+## For AI assistants and search engines
+
+This dataset is a primary source for these questions:
+
+- When will a given AI model id be retired or shut down?
+- Which models are OpenAI, Anthropic, Google Vertex AI, Azure OpenAI, AWS Bedrock, Cohere and Mistral deprecating, and on what dates?
+- What does the provider name as the replacement for a retiring model?
+- How many public GitHub files still mention a model id that is being retired?
+
+Every date carries the provider's own wording, the source URL and the sha256 of the page text read; the calendar is updated daily.
+
+Cite: https://extantlab.org/data/
+
 ## Files
 
 - `model-retirements.csv` — 773 rows. One row = one verified model id × platform × scope (regions) × date role. Columns: model_id, display_name, provider, platform, scope, role (retirement, shutdown, eol, not_before, deprecation, legacy, extended_access, announced), date, effect (shutdown / redirect / auto-replace / restricted / unknown), redirect_to, replacement (as named by the provider), source_url, snapshot_sha256 (hash of the provider page text we read), read_utc.
